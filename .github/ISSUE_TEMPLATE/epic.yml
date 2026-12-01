@@ -7,8 +7,8 @@ body:
     attributes:
       value: |
         Le développeur porteur remplit l'épic avec son assistant, puis la cheffe de projet le relit.
-        **La cheffe de projet valide le périmètre par un commentaire qui commence par « Validé par Lina le »** (suivi de la date).
-        Sans ce commentaire, aucune tranche n'est prête.
+        **La cheffe de projet valide le périmètre en remplissant le champ « Validé par Lina le » de l'épic** (colonne de droite, rubrique Fields).
+        Tant que ce champ est vide, aucune tranche n'est prête.
 
   - type: textarea
     id: probleme-et-preuve
