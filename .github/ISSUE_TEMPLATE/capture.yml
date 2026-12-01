@@ -1,0 +1,36 @@
+name: "Capture"
+description: "Un problème, une idée, une demande client : on la note, on la trie ensuite."
+labels: ["status:à-trier"]
+projects: ["faroad/2"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pas besoin d'être complet : l'équipe trie chaque semaine et revient vers vous si besoin.
+
+  - type: textarea
+    id: besoin
+    attributes:
+      label: "Besoin"
+      description: "Ce qui ne va pas ou ce qui manque, avec vos mots."
+      placeholder: "Ex : le client ne reçoit pas sa facture de novembre par e-mail."
+    validations:
+      required: true
+
+  - type: textarea
+    id: qui-est-touche
+    attributes:
+      label: "Qui est touché"
+      description: "Un client, un conducteur, un site, une équipe interne… et combien, si vous le savez."
+      placeholder: "Ex : les conducteurs de la société X, environ 20 personnes."
+    validations:
+      required: true
+
+  - type: textarea
+    id: preuve
+    attributes:
+      label: "Preuve"
+      description: "Ce qui montre le problème : capture d'écran, e-mail du client, numéro de borne, date et heure."
+      placeholder: "Ex : e-mail du client du 3 décembre, capture jointe."
+    validations:
+      required: false
