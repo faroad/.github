@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Le développeur porteur remplit l'épic avec son assistant, puis la cheffe de projet le relit.
-        **La cheffe de projet valide le périmètre en remplissant le champ « Validé par Lina le » de l'épic** (colonne de droite, rubrique Fields).
+        Le développeur porteur remplit l'épic avec son assistant, puis l'équipe le relit.
+        **Celui ou celle qui valide le périmètre remplit le champ « Périmètre validé le » de l'épic** (colonne de droite, rubrique Fields).
         Tant que ce champ est vide, aucune tranche n'est prête.
 
   - type: textarea
