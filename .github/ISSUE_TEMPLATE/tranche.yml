@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Dans un épic, rattachez cette issue comme sous-issue de l'épic. Sans épic, c'est la voie rapide : interdite en zone Sensible.
+        Dans un épic, rattachez cette issue comme sous-issue de l'épic. Sans épic, c'est la voie rapide : posez sa zone de risque sur le board FAROAD, la voie rapide est interdite en zone Sensible.
         Le contrôle de prêt commente l'issue ; c'est le développeur qui la passe en Ready.
 
   - type: textarea
@@ -45,17 +45,5 @@ body:
     attributes:
       label: "Dépendances"
       description: "Les tranches ou actions à faire avant. « Aucune » si c'est le cas."
-    validations:
-      required: true
-
-  - type: dropdown
-    id: zone-de-risque
-    attributes:
-      label: "Zone de risque"
-      description: "Sensible : facturation, paiement, bornes, migrations de base, connexion. Légère : textes, affichage sans calcul. Courante : le reste."
-      options:
-        - "Sensible"
-        - "Courante"
-        - "Légère"
     validations:
       required: true

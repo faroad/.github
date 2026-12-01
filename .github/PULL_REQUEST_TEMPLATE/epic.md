@@ -11,7 +11,7 @@
 
 ## Zone de risque
 
-<!-- Sensible, Courante ou Légère, celle de l'épic. -->
+<!-- Recopiée du board : Sensible, Courante ou Légère. En Sensible, revue approfondie. -->
 
 ## Pour le relecteur
 

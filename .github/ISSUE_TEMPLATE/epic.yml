@@ -7,26 +7,14 @@ body:
     attributes:
       value: |
         Le développeur porteur remplit l'épic avec son assistant, puis l'équipe le relit.
-        **Celui ou celle qui valide le périmètre remplit le champ « Périmètre validé le » de l'épic** (colonne de droite, rubrique Fields).
-        Tant que ce champ est vide, aucune tranche n'est prête.
+        La taille et la zone de risque se posent sur le board FAROAD.
+        **Valider le périmètre, c'est passer l'épic en Ready sur le board.** Avant, aucune tranche n'est prête.
 
   - type: textarea
     id: probleme-et-preuve
     attributes:
       label: "Problème et preuve"
       description: "Le problème à régler et ce qui montre qu'il existe (captures, issues, chiffres)."
-    validations:
-      required: true
-
-  - type: dropdown
-    id: taille
-    attributes:
-      label: "Taille"
-      description: "Si c'est plus gros que L, découpez en plusieurs épics."
-      options:
-        - "S — 3 jours"
-        - "M — 5 jours"
-        - "L — 10 jours"
     validations:
       required: true
 
@@ -51,18 +39,6 @@ body:
     attributes:
       label: "Règles métier"
       description: "Les règles à respecter : calculs, cas particuliers, exceptions clients."
-    validations:
-      required: true
-
-  - type: dropdown
-    id: zone-de-risque
-    attributes:
-      label: "Zone de risque"
-      description: "Sensible : facturation, paiement, bornes, migrations de base, connexion. Légère : textes, affichage sans calcul. Courante : le reste."
-      options:
-        - "Sensible"
-        - "Courante"
-        - "Légère"
     validations:
       required: true
 
